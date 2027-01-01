@@ -4,6 +4,8 @@ pick_bidding(stats) gets:
   {"conversions_30d": 12, "has_value": false, "cpa_target_known": false, "roas_target_known": false,
    "days_since_change": 20}
 
+This models the cautious school for an account with no verified conversion tag. With a verified tag, many practitioners start on conversion bidding instead (UNVERIFIED; the lesson shows both camps).
+
 COURSE RULES (teaching thresholds, not Google's numbers; the help pages give their own guidance and change, UNVERIFIED):
   fewer than 15 conversions in 30 days   ->  "max_clicks_cap"   (clicks with a maximum click price you set)
   15 to 29 conversions                   ->  "max_conversions"
