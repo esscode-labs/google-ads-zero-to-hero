@@ -1,0 +1,20 @@
+{
+ "a": [],
+ "b": [
+  "TOO_LITTLE_DATA"
+ ],
+ "c": [
+  "CONVERSIONS_DOWN",
+  "COST_UP",
+  "CPA_UP",
+  "OVER_BREAK_EVEN"
+ ],
+ "d": [
+  "NO_CONVERSIONS"
+ ],
+ "e": [],
+ "f": [
+  "COST_UP",
+  "OVER_BREAK_EVEN"
+ ]
+}

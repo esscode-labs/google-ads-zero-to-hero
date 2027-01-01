@@ -1,0 +1,23 @@
+{
+ "a": [],
+ "b": [
+  "PAGEVIEW_PRIMARY"
+ ],
+ "c": [
+  "DUPLICATE_NAME",
+  "EVERY_COUNT_LEAD",
+  "UNTESTED"
+ ],
+ "d": [
+  "NO_CONSENT",
+  "PII_IN_URL",
+  "SALE_NO_VALUE"
+ ],
+ "e": [
+  "NO_PRIMARY",
+  "PII_IN_URL"
+ ],
+ "f": [
+  "PII_IN_URL"
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "a": {
+  "break_even_cpa": 18.0,
+  "clicks_needed": 1334,
+  "daily_budget": 20.01,
+  "expected_cpa": 15.0,
+  "monthly_cost": 600.3,
+  "verdict": "viable"
+ },
+ "b": {
+  "break_even_cpa": 18.0,
+  "clicks_needed": 2000,
+  "daily_budget": 60.0,
+  "expected_cpa": 45.0,
+  "monthly_cost": 1800.0,
+  "verdict": "not viable"
+ },
+ "c": {
+  "break_even_cpa": 19.2,
+  "clicks_needed": 2500,
+  "daily_budget": 50.0,
+  "expected_cpa": 15.0,
+  "monthly_cost": 1500.0,
+  "verdict": "over limit"
+ },
+ "d": {
+  "break_even_cpa": 12.0,
+  "clicks_needed": 400,
+  "daily_budget": 6.67,
+  "expected_cpa": 10.0,
+  "monthly_cost": 200.0,
+  "verdict": "viable"
+ }
+}

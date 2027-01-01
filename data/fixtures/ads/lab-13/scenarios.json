@@ -1,0 +1,125 @@
+{
+ "kind": "codes",
+ "scenarios": [
+  {
+   "id": "a",
+   "args": [
+    {
+     "clicks": 120,
+     "cost": 54.0,
+     "conversions": 4
+    },
+    {
+     "clicks": 110,
+     "cost": 50.0,
+     "conversions": 4
+    },
+    {
+     "noise_pct": 20,
+     "min_clicks": 50,
+     "break_even_cpa": 18.0
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "args": [
+    {
+     "clicks": 30,
+     "cost": 20.0,
+     "conversions": 0
+    },
+    {
+     "clicks": 100,
+     "cost": 40.0,
+     "conversions": 2
+    },
+    {
+     "noise_pct": 20,
+     "min_clicks": 50,
+     "break_even_cpa": 18.0
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "args": [
+    {
+     "clicks": 150,
+     "cost": 80.0,
+     "conversions": 3
+    },
+    {
+     "clicks": 120,
+     "cost": 50.0,
+     "conversions": 6
+    },
+    {
+     "noise_pct": 20,
+     "min_clicks": 50,
+     "break_even_cpa": 18.0
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "args": [
+    {
+     "clicks": 100,
+     "cost": 45.0,
+     "conversions": 0
+    },
+    {
+     "clicks": 100,
+     "cost": 40.0,
+     "conversions": 2
+    },
+    {
+     "noise_pct": 20,
+     "min_clicks": 50,
+     "break_even_cpa": 18.0
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "args": [
+    {
+     "clicks": 100,
+     "cost": 36.0,
+     "conversions": 2
+    },
+    {
+     "clicks": 100,
+     "cost": 36.0,
+     "conversions": 2
+    },
+    {
+     "noise_pct": 20,
+     "min_clicks": 50,
+     "break_even_cpa": 18.0
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "args": [
+    {
+     "clicks": 100,
+     "cost": 40.0,
+     "conversions": 1
+    },
+    {
+     "clicks": 100,
+     "cost": 30.0,
+     "conversions": 0
+    },
+    {
+     "noise_pct": 20,
+     "min_clicks": 50,
+     "break_even_cpa": 18.0
+    }
+   ]
+  }
+ ]
+}

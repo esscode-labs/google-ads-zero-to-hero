@@ -1,0 +1,91 @@
+{
+ "kind": "exact",
+ "scenarios": [
+  {
+   "id": "a",
+   "args": [
+    {
+     "keywords": [
+      {
+       "text": "sourdough starter kit",
+       "match": "phrase"
+      },
+      {
+       "text": "bread baking box",
+       "match": "exact"
+      },
+      {
+       "text": "bake bread",
+       "match": "broad"
+      }
+     ],
+     "negatives": [
+      {
+       "text": "free",
+       "match": "broad"
+      },
+      {
+       "text": "how to make",
+       "match": "phrase"
+      },
+      {
+       "text": "machine bread",
+       "match": "exact"
+      }
+     ]
+    },
+    [
+     "buy sourdough starter kit online",
+     "sourdough starter kit",
+     "bread baking box",
+     "bread baking box gift",
+     "free sourdough starter kit",
+     "how to make bread",
+     "bake some bread",
+     "bread machine",
+     "machine bread"
+    ]
+   ]
+  },
+  {
+   "id": "b",
+   "args": [
+    {
+     "keywords": [
+      {
+       "text": "starter kit",
+       "match": "phrase"
+      },
+      {
+       "text": "free shipping box",
+       "match": "exact"
+      }
+     ],
+     "negatives": [
+      {
+       "text": "free",
+       "match": "phrase"
+      }
+     ]
+    },
+    [
+     "starter kit for sourdough",
+     "free shipping box",
+     "kit starter"
+    ]
+   ]
+  },
+  {
+   "id": "c",
+   "args": [
+    {
+     "keywords": [],
+     "negatives": []
+    },
+    [
+     "anything at all"
+    ]
+   ]
+  }
+ ]
+}

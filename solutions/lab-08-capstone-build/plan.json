@@ -1,0 +1,206 @@
+{
+  "business": {
+    "name": "Juniper Bakehouse",
+    "note": "Fictional shop, synthetic numbers. cvr_pct and avg_cpc are ASSUMPTIONS to be replaced with real ones after launch.",
+    "price": 36.0,
+    "margin_pct": 50,
+    "cvr_pct": 3.0,
+    "avg_cpc": 0.45,
+    "orders_goal": 40,
+    "owner_monthly_limit": 900
+  },
+  "account": {
+    "id": "000-000-0000",
+    "time_zone": "America/Chicago",
+    "currency": "USD"
+  },
+  "budget": {
+    "daily": 20.0,
+    "max_cpa": 16.0
+  },
+  "campaign": {
+    "name": "Search - Starter kits",
+    "type": "search",
+    "networks": {
+      "search_partners": false,
+      "display": false
+    },
+    "location_option": "presence",
+    "locations": [
+      "United States"
+    ],
+    "languages": [
+      "en"
+    ],
+    "account_time_zone": "America/Chicago",
+    "schedule": [
+      {
+        "days": [
+          "mon",
+          "tue",
+          "wed",
+          "thu",
+          "fri"
+        ],
+        "start": 7,
+        "end": 22
+      },
+      {
+        "days": [
+          "sat",
+          "sun"
+        ],
+        "start": 8,
+        "end": 20
+      }
+    ]
+  },
+  "ad_groups": [
+    {
+      "name": "Sourdough starter kit",
+      "final_url": "https://juniper-bakehouse.example.test/starter-kit",
+      "keywords": [
+        {
+          "text": "sourdough starter kit",
+          "match": "phrase"
+        },
+        {
+          "text": "buy sourdough starter",
+          "match": "exact"
+        },
+        {
+          "text": "sourdough starter kit for beginners",
+          "match": "exact"
+        }
+      ],
+      "rsa": {
+        "headlines": [
+          "Sourdough Starter Kit",
+          "Bake Your First Loaf",
+          "Starter, Flour and a Guide",
+          "Ships From Our Bakehouse",
+          "Made for Beginners"
+        ],
+        "descriptions": [
+          "Everything in one box to start a sourdough starter at home.",
+          "Clear step-by-step guide included. Starter kit for $36."
+        ]
+      }
+    },
+    {
+      "name": "Beginner bread baking box",
+      "final_url": "https://juniper-bakehouse.example.test/baking-box",
+      "keywords": [
+        {
+          "text": "bread baking box",
+          "match": "phrase"
+        },
+        {
+          "text": "beginner bread baking kit",
+          "match": "exact"
+        }
+      ],
+      "rsa": {
+        "headlines": [
+          "Bread Baking Box",
+          "Flour, Yeast and a Recipe",
+          "Bake Bread This Weekend",
+          "Small Batch Baking Kit"
+        ],
+        "descriptions": [
+          "A monthly box with flour, tools and a tested recipe card.",
+          "Pause or cancel whenever you like. Shipped across the country."
+        ]
+      }
+    }
+  ],
+  "negatives": [
+    "free",
+    "recipe",
+    "recipes",
+    "jobs",
+    "course",
+    "pdf",
+    "youtube",
+    "how to make",
+    "machine",
+    "wholesale"
+  ],
+  "bidding": {
+    "strategy": "max_clicks_cap",
+    "max_cpc_cap": 0.8
+  },
+  "stats": {
+    "conversions_30d": 0,
+    "has_value": false,
+    "cpa_target_known": false,
+    "roas_target_known": false,
+    "days_since_change": 14
+  },
+  "conversions": {
+    "actions": [
+      {
+        "name": "Purchase",
+        "primary": true,
+        "kind": "sale",
+        "counting": "every",
+        "value": 36.0,
+        "tested": true
+      },
+      {
+        "name": "Newsletter signup",
+        "primary": false,
+        "kind": "lead",
+        "counting": "one",
+        "value": 0,
+        "tested": true
+      }
+    ],
+    "thank_you_url": "https://juniper-bakehouse.example.test/thanks?order=1042",
+    "consent_handled": true
+  },
+  "launch": {
+    "billing_ok": true,
+    "policy_checked": true,
+    "landing_tested": true,
+    "approved_by": "owner",
+    "rollback": "pause the campaign and restore the saved settings sheet"
+  },
+  "routine": {
+    "weekly_day": "Monday",
+    "minutes": 30,
+    "change_log": true,
+    "one_change_at_a_time": true,
+    "wait_days_after_change": 7,
+    "no_change_without_approval": true,
+    "handover_triggers": [
+      "spend_over_cap",
+      "tracking_broken",
+      "policy_disapproval",
+      "no_conversions_30d"
+    ],
+    "weekly_report_sections": [
+      "spend",
+      "results",
+      "decisions",
+      "unknowns"
+    ]
+  },
+  "change_log": [
+    {
+      "date": "2027-03-01",
+      "kind": "keywords",
+      "what": "add 3 negatives from the first search terms read",
+      "reason": "3 terms with clicks and no relevance",
+      "expected": "less spend on recipe searches by the next weekly read"
+    },
+    {
+      "date": "2027-03-10",
+      "kind": "budget",
+      "what": "raise the daily budget",
+      "reason": "budget limited the campaign on 4 of 7 days",
+      "expected": "more clicks, same cost per order, checked in 7 days",
+      "pct": 15
+    }
+  ]
+}

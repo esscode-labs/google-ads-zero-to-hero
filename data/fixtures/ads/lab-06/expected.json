@@ -1,0 +1,25 @@
+{
+ "a": [],
+ "b": [
+  "DESCRIPTION_TOO_LONG",
+  "HEADLINE_TOO_LONG",
+  "SHOUTING"
+ ],
+ "c": [
+  "BANNED_CLAIM",
+  "UNBACKED_FREE",
+  "UNSUPPORTED_PRICE"
+ ],
+ "d": [
+  "DUPLICATE_ASSET",
+  "TOO_FEW_DESCRIPTIONS",
+  "TOO_FEW_HEADLINES"
+ ],
+ "e": [
+  "TOO_MANY_DESCRIPTIONS",
+  "TOO_MANY_HEADLINES"
+ ],
+ "f": [
+  "NO_KEYWORD_HEADLINE"
+ ]
+}

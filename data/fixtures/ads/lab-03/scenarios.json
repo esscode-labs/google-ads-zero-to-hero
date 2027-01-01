@@ -1,0 +1,67 @@
+{
+ "kind": "exact",
+ "scenarios": [
+  {
+   "id": "a",
+   "args": [
+    [
+     {
+      "impressions": 1000,
+      "clicks": 50,
+      "cost_micros": 45000000,
+      "conversions": 2,
+      "conversion_value": 72.0
+     },
+     {
+      "impressions": 200,
+      "clicks": 10,
+      "cost_micros": 9000000,
+      "conversions": 1,
+      "conversion_value": 36.0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "b",
+   "args": [
+    [
+     {
+      "impressions": 500,
+      "clicks": 0,
+      "cost_micros": 0,
+      "conversions": 0,
+      "conversion_value": 0.0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "c",
+   "args": [
+    [
+     {
+      "impressions": 800,
+      "clicks": 40,
+      "cost_micros": 36000000,
+      "conversions": 0,
+      "conversion_value": 0.0
+     },
+     {
+      "impressions": 1200,
+      "clicks": 60,
+      "cost_micros": 66000000,
+      "conversions": 3,
+      "conversion_value": 108.0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "d",
+   "args": [
+    []
+   ]
+  }
+ ]
+}

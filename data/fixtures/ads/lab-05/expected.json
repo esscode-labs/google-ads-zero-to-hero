@@ -1,0 +1,32 @@
+{
+ "a": {
+  "conflicts": [],
+  "labels": {
+   "bake some bread": "matched",
+   "bread baking box": "matched",
+   "bread baking box gift": "unmatched",
+   "bread machine": "unmatched",
+   "buy sourdough starter kit online": "matched",
+   "free sourdough starter kit": "blocked",
+   "how to make bread": "blocked",
+   "machine bread": "blocked",
+   "sourdough starter kit": "matched"
+  }
+ },
+ "b": {
+  "conflicts": [
+   "free shipping box"
+  ],
+  "labels": {
+   "free shipping box": "blocked",
+   "kit starter": "unmatched",
+   "starter kit for sourdough": "matched"
+  }
+ },
+ "c": {
+  "conflicts": [],
+  "labels": {
+   "anything at all": "unmatched"
+  }
+ }
+}

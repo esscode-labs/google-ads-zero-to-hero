@@ -1,0 +1,158 @@
+{
+ "kind": "codes",
+ "scenarios": [
+  {
+   "id": "a",
+   "args": [
+    {
+     "headlines": [
+      "Sourdough Starter Kit",
+      "Bake Your First Loaf",
+      "Made for Beginners"
+     ],
+     "descriptions": [
+      "Everything in one box to start a starter at home.",
+      "Step-by-step guide included. Kit for $36."
+     ]
+    },
+    {
+     "keyword": "sourdough starter kit",
+     "allowed_prices": [
+      36
+     ],
+     "free_offer": false
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "args": [
+    {
+     "headlines": [
+      "Sourdough Starter Kit",
+      "This headline is clearly longer than thirty",
+      "BAKE NOW"
+     ],
+     "descriptions": [
+      "Flour Flour Flour Flour Flour Flour Flour Flour Flour Flour Flour Flour Flour Flour Flour F",
+      "Short one."
+     ]
+    },
+    {
+     "keyword": "sourdough starter kit",
+     "allowed_prices": [
+      36
+     ],
+     "free_offer": false
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "args": [
+    {
+     "headlines": [
+      "Best Sourdough Starter Kit",
+      "Free Shipping Today",
+      "Only $29 Today"
+     ],
+     "descriptions": [
+      "Guaranteed rise in 3 days.",
+      "A bestseller with a guide for $36."
+     ]
+    },
+    {
+     "keyword": "sourdough starter kit",
+     "allowed_prices": [
+      36
+     ],
+     "free_offer": false
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "args": [
+    {
+     "headlines": [
+      "Sourdough Starter Kit",
+      "sourdough  starter kit"
+     ],
+     "descriptions": [
+      "One only."
+     ]
+    },
+    {
+     "keyword": "sourdough starter kit",
+     "allowed_prices": [
+      36
+     ],
+     "free_offer": false
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "args": [
+    {
+     "headlines": [
+      "Headline number 0",
+      "Headline number 1",
+      "Headline number 2",
+      "Headline number 3",
+      "Headline number 4",
+      "Headline number 5",
+      "Headline number 6",
+      "Headline number 7",
+      "Headline number 8",
+      "Headline number 9",
+      "Headline number 10",
+      "Headline number 11",
+      "Headline number 12",
+      "Headline number 13",
+      "Headline number 14",
+      "Headline number 15",
+      "Sourdough Starter Kit"
+     ],
+     "descriptions": [
+      "Description number 0 with enough words",
+      "Description number 1 with enough words",
+      "Description number 2 with enough words",
+      "Description number 3 with enough words",
+      "Description number 4 with enough words"
+     ]
+    },
+    {
+     "keyword": "sourdough starter kit",
+     "allowed_prices": [
+      36
+     ],
+     "free_offer": false
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "args": [
+    {
+     "headlines": [
+      "Bake Your First Loaf",
+      "Made for Beginners",
+      "Flour and Guide"
+     ],
+     "descriptions": [
+      "A box with a guide.",
+      "Free gift with every kit."
+     ]
+    },
+    {
+     "keyword": "sourdough starter kit",
+     "allowed_prices": [
+      36
+     ],
+     "free_offer": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "a": [],
+ "b": [
+  "NO_AD_GROUPS"
+ ],
+ "c": [
+  "DUPLICATE_AD_GROUP_NAME",
+  "EMPTY_AD_GROUP",
+  "NO_RSA"
+ ],
+ "d": [
+  "DUPLICATE_KEYWORD",
+  "NO_FINAL_URL"
+ ],
+ "e": [
+  "TOO_MANY_KEYWORDS"
+ ],
+ "f": []
+}

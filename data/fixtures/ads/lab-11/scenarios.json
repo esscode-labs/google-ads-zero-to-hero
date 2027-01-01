@@ -1,0 +1,157 @@
+{
+ "kind": "codes",
+ "scenarios": [
+  {
+   "id": "a",
+   "args": [
+    [
+     {
+      "date": "2027-03-01",
+      "kind": "keywords",
+      "what": "w",
+      "reason": "r",
+      "expected": "e",
+      "pct": 0
+     },
+     {
+      "date": "2027-03-08",
+      "kind": "ads",
+      "what": "w",
+      "reason": "r",
+      "expected": "e",
+      "pct": 0
+     },
+     {
+      "date": "2027-03-20",
+      "kind": "budget",
+      "what": "w",
+      "reason": "r",
+      "expected": "e",
+      "pct": 15
+     }
+    ]
+   ]
+  },
+  {
+   "id": "b",
+   "args": [
+    [
+     {
+      "date": "2027-03-01",
+      "kind": "keywords",
+      "what": "w",
+      "reason": " ",
+      "expected": "e",
+      "pct": 0
+     },
+     {
+      "date": "2027-03-15",
+      "kind": "ads",
+      "what": "w",
+      "reason": "r",
+      "expected": "",
+      "pct": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "c",
+   "args": [
+    [
+     {
+      "date": "2027-03-01",
+      "kind": "keywords",
+      "what": "w",
+      "reason": "r",
+      "expected": "e",
+      "pct": 0
+     },
+     {
+      "date": "2027-03-01",
+      "kind": "ads",
+      "what": "w",
+      "reason": "r",
+      "expected": "e",
+      "pct": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "d",
+   "args": [
+    [
+     {
+      "date": "2027-03-01",
+      "kind": "bidding",
+      "what": "w",
+      "reason": "r",
+      "expected": "e",
+      "pct": 0
+     },
+     {
+      "date": "2027-03-07",
+      "kind": "settings",
+      "what": "w",
+      "reason": "r",
+      "expected": "e",
+      "pct": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "e",
+   "args": [
+    [
+     {
+      "date": "2027-03-01",
+      "kind": "budget",
+      "what": "w",
+      "reason": "r",
+      "expected": "e",
+      "pct": -30
+     },
+     {
+      "date": "2027-03-15",
+      "kind": "budget",
+      "what": "w",
+      "reason": "r",
+      "expected": "e",
+      "pct": 20
+     }
+    ]
+   ]
+  },
+  {
+   "id": "f",
+   "args": [
+    [
+     {
+      "date": "2027-03-20",
+      "kind": "ads",
+      "what": "w",
+      "reason": "r",
+      "expected": "e",
+      "pct": 0
+     },
+     {
+      "date": "2027-03-01",
+      "kind": "ads",
+      "what": "w",
+      "reason": "r",
+      "expected": "e",
+      "pct": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "g",
+   "args": [
+    []
+   ]
+  }
+ ]
+}

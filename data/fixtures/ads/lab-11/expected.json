@@ -1,0 +1,18 @@
+{
+ "a": [],
+ "b": [
+  "NO_EXPECTED",
+  "NO_REASON"
+ ],
+ "c": [
+  "SAME_DAY_MULTIPLE"
+ ],
+ "d": [
+  "TOO_SOON"
+ ],
+ "e": [
+  "BUDGET_JUMP"
+ ],
+ "f": [],
+ "g": []
+}

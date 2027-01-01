@@ -1,0 +1,57 @@
+{
+ "kind": "exact",
+ "scenarios": [
+  {
+   "id": "a",
+   "args": [
+    {
+     "price": 36.0,
+     "margin_pct": 50,
+     "cvr_pct": 3.0,
+     "avg_cpc": 0.45,
+     "orders_goal": 40,
+     "owner_monthly_limit": 900
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "args": [
+    {
+     "price": 36.0,
+     "margin_pct": 50,
+     "cvr_pct": 2.0,
+     "avg_cpc": 0.9,
+     "orders_goal": 40,
+     "owner_monthly_limit": 2000
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "args": [
+    {
+     "price": 48.0,
+     "margin_pct": 40,
+     "cvr_pct": 4.0,
+     "avg_cpc": 0.6,
+     "orders_goal": 100,
+     "owner_monthly_limit": 1000
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "args": [
+    {
+     "price": 20.0,
+     "margin_pct": 60,
+     "cvr_pct": 5.0,
+     "avg_cpc": 0.5,
+     "orders_goal": 20,
+     "owner_monthly_limit": 300
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "kind": "exact",
+ "scenarios": [
+  {
+   "id": "a",
+   "args": [
+    [
+     {
+      "term": "sourdough starter kit",
+      "clicks": 30,
+      "conversions": 3,
+      "cost_micros": 13500000
+     },
+     {
+      "term": "buy sourdough starter",
+      "clicks": 12,
+      "conversions": 1,
+      "cost_micros": 5400000
+     },
+     {
+      "term": "free sourdough recipe",
+      "clicks": 9,
+      "conversions": 0,
+      "cost_micros": 4050000
+     },
+     {
+      "term": "sourdough starter free sample",
+      "clicks": 4,
+      "conversions": 1,
+      "cost_micros": 1800000
+     },
+     {
+      "term": "bread baking classes near me",
+      "clicks": 8,
+      "conversions": 0,
+      "cost_micros": 3600000
+     },
+     {
+      "term": "sourdough starter jar",
+      "clicks": 3,
+      "conversions": 0,
+      "cost_micros": 1350000
+     },
+     {
+      "term": "Bread Baking Box",
+      "clicks": 6,
+      "conversions": 1,
+      "cost_micros": 2700000
+     }
+    ],
+    {
+     "min_clicks": 5,
+     "bad_words": [
+      "free",
+      "recipe",
+      "jobs"
+     ],
+     "keywords": [
+      "sourdough starter kit",
+      "bread baking box"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "args": [
+    [],
+    {
+     "min_clicks": 5,
+     "bad_words": [
+      "free",
+      "recipe",
+      "jobs"
+     ],
+     "keywords": [
+      "sourdough starter kit",
+      "bread baking box"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "args": [
+    [
+     {
+      "term": "bakery jobs",
+      "clicks": 1,
+      "conversions": 0,
+      "cost_micros": 400000
+     },
+     {
+      "term": "sourdough recipe ideas",
+      "clicks": 2,
+      "conversions": 0,
+      "cost_micros": 900000
+     }
+    ],
+    {
+     "min_clicks": 5,
+     "bad_words": [
+      "free",
+      "recipe",
+      "jobs"
+     ],
+     "keywords": [
+      "sourdough starter kit",
+      "bread baking box"
+     ]
+    }
+   ]
+  }
+ ]
+}

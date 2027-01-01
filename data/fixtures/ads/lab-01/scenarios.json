@@ -1,0 +1,104 @@
+{
+ "kind": "exact",
+ "scenarios": [
+  {
+   "id": "a",
+   "args": [
+    {
+     "slots": 3,
+     "min_rank": 500,
+     "bidders": [
+      {
+       "name": "Crumb & Co",
+       "max_cpc": 200,
+       "quality": 8
+      },
+      {
+       "name": "Loaf Lane",
+       "max_cpc": 250,
+       "quality": 5
+      },
+      {
+       "name": "Rye Road",
+       "max_cpc": 300,
+       "quality": 3
+      },
+      {
+       "name": "Bun Bros",
+       "max_cpc": 400,
+       "quality": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "args": [
+    {
+     "slots": 1,
+     "min_rank": 300,
+     "bidders": [
+      {
+       "name": "Yeast Yard",
+       "max_cpc": 250,
+       "quality": 2
+      },
+      {
+       "name": "Oven Oak",
+       "max_cpc": 100,
+       "quality": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "args": [
+    {
+     "slots": 3,
+     "min_rank": 900,
+     "bidders": [
+      {
+       "name": "Tiny Tin",
+       "max_cpc": 50,
+       "quality": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "args": [
+    {
+     "slots": 2,
+     "min_rank": 400,
+     "bidders": [
+      {
+       "name": "A1",
+       "max_cpc": 120,
+       "quality": 9
+      },
+      {
+       "name": "B1",
+       "max_cpc": 150,
+       "quality": 6
+      },
+      {
+       "name": "C1",
+       "max_cpc": 220,
+       "quality": 4
+      },
+      {
+       "name": "D1",
+       "max_cpc": 300,
+       "quality": 3
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

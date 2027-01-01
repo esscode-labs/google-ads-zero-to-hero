@@ -1,0 +1,236 @@
+{
+ "kind": "codes",
+ "scenarios": [
+  {
+   "id": "a",
+   "args": [
+    {
+     "ad_groups": [
+      {
+       "name": "Starter kit",
+       "keywords": [
+        {
+         "text": "sourdough starter kit",
+         "match": "phrase"
+        }
+       ],
+       "rsa": {
+        "headlines": [
+         "h"
+        ],
+        "descriptions": [
+         "d"
+        ]
+       },
+       "final_url": "https://juniper-bakehouse.example.test/x"
+      },
+      {
+       "name": "Baking box",
+       "keywords": [
+        {
+         "text": "bread baking box",
+         "match": "phrase"
+        }
+       ],
+       "rsa": {
+        "headlines": [
+         "h"
+        ],
+        "descriptions": [
+         "d"
+        ]
+       },
+       "final_url": "https://juniper-bakehouse.example.test/x"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "args": [
+    {
+     "ad_groups": []
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "args": [
+    {
+     "ad_groups": [
+      {
+       "name": "Starter kit",
+       "keywords": [],
+       "rsa": {
+        "headlines": [
+         "h"
+        ],
+        "descriptions": [
+         "d"
+        ]
+       },
+       "final_url": "https://juniper-bakehouse.example.test/x"
+      },
+      {
+       "name": "starter KIT ",
+       "keywords": [
+        {
+         "text": "a",
+         "match": "phrase"
+        }
+       ],
+       "final_url": "https://juniper-bakehouse.example.test/x"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "args": [
+    {
+     "ad_groups": [
+      {
+       "name": "One",
+       "keywords": [
+        {
+         "text": "dough starter",
+         "match": "phrase"
+        }
+       ],
+       "rsa": {
+        "headlines": [
+         "h"
+        ],
+        "descriptions": [
+         "d"
+        ]
+       },
+       "final_url": "https://juniper-bakehouse.example.test/x"
+      },
+      {
+       "name": "Two",
+       "keywords": [
+        {
+         "text": "Dough Starter ",
+         "match": "phrase"
+        },
+        {
+         "text": "x",
+         "match": "phrase"
+        }
+       ],
+       "rsa": {
+        "headlines": [
+         "h"
+        ],
+        "descriptions": [
+         "d"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "args": [
+    {
+     "ad_groups": [
+      {
+       "name": "Many",
+       "keywords": [
+        {
+         "text": "term 0",
+         "match": "phrase"
+        },
+        {
+         "text": "term 1",
+         "match": "phrase"
+        },
+        {
+         "text": "term 2",
+         "match": "phrase"
+        },
+        {
+         "text": "term 3",
+         "match": "phrase"
+        },
+        {
+         "text": "term 4",
+         "match": "phrase"
+        },
+        {
+         "text": "term 5",
+         "match": "phrase"
+        },
+        {
+         "text": "term 6",
+         "match": "phrase"
+        },
+        {
+         "text": "term 7",
+         "match": "phrase"
+        },
+        {
+         "text": "term 8",
+         "match": "phrase"
+        },
+        {
+         "text": "term 9",
+         "match": "phrase"
+        },
+        {
+         "text": "term 10",
+         "match": "phrase"
+        }
+       ],
+       "rsa": {
+        "headlines": [
+         "h"
+        ],
+        "descriptions": [
+         "d"
+        ]
+       },
+       "final_url": "https://juniper-bakehouse.example.test/x"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "args": [
+    {
+     "ad_groups": [
+      {
+       "name": "Mix",
+       "keywords": [
+        {
+         "text": "same",
+         "match": "exact"
+        },
+        {
+         "text": "same",
+         "match": "phrase"
+        }
+       ],
+       "rsa": {
+        "headlines": [
+         "h"
+        ],
+        "descriptions": [
+         "d"
+        ]
+       },
+       "final_url": "https://juniper-bakehouse.example.test/x"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

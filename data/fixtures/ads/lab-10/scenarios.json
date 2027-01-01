@@ -1,0 +1,89 @@
+{
+ "kind": "exact",
+ "scenarios": [
+  {
+   "id": "a",
+   "args": [
+    {
+     "conversions_30d": 0,
+     "has_value": false,
+     "cpa_target_known": false,
+     "roas_target_known": false,
+     "days_since_change": 20
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "args": [
+    {
+     "conversions_30d": 14,
+     "has_value": false,
+     "cpa_target_known": false,
+     "roas_target_known": false,
+     "days_since_change": 3
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "args": [
+    {
+     "conversions_30d": 15,
+     "has_value": false,
+     "cpa_target_known": false,
+     "roas_target_known": false,
+     "days_since_change": 20
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "args": [
+    {
+     "conversions_30d": 29,
+     "has_value": true,
+     "cpa_target_known": true,
+     "roas_target_known": true,
+     "days_since_change": 20
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "args": [
+    {
+     "conversions_30d": 30,
+     "has_value": true,
+     "cpa_target_known": true,
+     "roas_target_known": true,
+     "days_since_change": 20
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "args": [
+    {
+     "conversions_30d": 45,
+     "has_value": true,
+     "cpa_target_known": true,
+     "roas_target_known": false,
+     "days_since_change": 20
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "args": [
+    {
+     "conversions_30d": 45,
+     "has_value": false,
+     "cpa_target_known": false,
+     "roas_target_known": false,
+     "days_since_change": 7
+    }
+   ]
+  }
+ ]
+}

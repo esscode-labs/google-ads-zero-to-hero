@@ -1,0 +1,135 @@
+{
+ "kind": "codes",
+ "scenarios": [
+  {
+   "id": "a",
+   "args": [
+    {
+     "actions": [
+      {
+       "name": "Purchase",
+       "primary": true,
+       "kind": "sale",
+       "counting": "every",
+       "value": 36.0,
+       "tested": true
+      },
+      {
+       "name": "Signup",
+       "primary": false,
+       "kind": "lead",
+       "counting": "one",
+       "value": 0,
+       "tested": true
+      }
+     ],
+     "thank_you_url": "https://juniper-bakehouse.example.test/thanks?order=1042",
+     "consent_handled": true
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "args": [
+    {
+     "actions": [
+      {
+       "name": "Page view",
+       "primary": true,
+       "kind": "page_view",
+       "counting": "every",
+       "value": 0,
+       "tested": true
+      }
+     ],
+     "thank_you_url": "https://juniper-bakehouse.example.test/thanks?order=1042",
+     "consent_handled": true
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "args": [
+    {
+     "actions": [
+      {
+       "name": "Lead",
+       "primary": true,
+       "kind": "lead",
+       "counting": "every",
+       "value": 0,
+       "tested": false
+      },
+      {
+       "name": "lead ",
+       "primary": false,
+       "kind": "lead",
+       "counting": "one",
+       "value": 0,
+       "tested": true
+      }
+     ],
+     "thank_you_url": "https://juniper-bakehouse.example.test/thanks?order=1042",
+     "consent_handled": true
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "args": [
+    {
+     "actions": [
+      {
+       "name": "Purchase",
+       "primary": true,
+       "kind": "sale",
+       "counting": "one",
+       "value": 0,
+       "tested": true
+      }
+     ],
+     "thank_you_url": "https://juniper-bakehouse.example.test/thanks?Email=ana@example.test",
+     "consent_handled": false
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "args": [
+    {
+     "actions": [
+      {
+       "name": "Purchase",
+       "primary": false,
+       "kind": "sale",
+       "counting": "one",
+       "value": 36.0,
+       "tested": true
+      }
+     ],
+     "thank_you_url": "https://juniper-bakehouse.example.test/thanks/ana@example.test",
+     "consent_handled": true
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "args": [
+    {
+     "actions": [
+      {
+       "name": "Purchase",
+       "primary": true,
+       "kind": "sale",
+       "counting": "one",
+       "value": 36.0,
+       "tested": true
+      }
+     ],
+     "thank_you_url": "https://juniper-bakehouse.example.test/thanks?Phone=1&utm_source=mail",
+     "consent_handled": true
+    }
+   ]
+  }
+ ]
+}

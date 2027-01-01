@@ -1,0 +1,25 @@
+{
+ "a": {
+  "actions": {
+   "Bread Baking Box": "keep",
+   "bread baking classes near me": "review",
+   "buy sourdough starter": "add_keyword",
+   "free sourdough recipe": "negative",
+   "sourdough starter free sample": "watch",
+   "sourdough starter jar": "keep",
+   "sourdough starter kit": "keep"
+  },
+  "negative_spend_micros": 4050000
+ },
+ "b": {
+  "actions": {},
+  "negative_spend_micros": 0
+ },
+ "c": {
+  "actions": {
+   "bakery jobs": "negative",
+   "sourdough recipe ideas": "negative"
+  },
+  "negative_spend_micros": 1300000
+ }
+}

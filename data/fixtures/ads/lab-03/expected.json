@@ -1,0 +1,30 @@
+{
+ "a": {
+  "avg_cpc": 0.9,
+  "cpa": 18.0,
+  "ctr_pct": 5.0,
+  "cvr_pct": 5.0,
+  "roas": 2.0
+ },
+ "b": {
+  "avg_cpc": null,
+  "cpa": null,
+  "ctr_pct": 0.0,
+  "cvr_pct": null,
+  "roas": null
+ },
+ "c": {
+  "avg_cpc": 1.02,
+  "cpa": 34.0,
+  "ctr_pct": 5.0,
+  "cvr_pct": 3.0,
+  "roas": 1.06
+ },
+ "d": {
+  "avg_cpc": null,
+  "cpa": null,
+  "ctr_pct": null,
+  "cvr_pct": null,
+  "roas": null
+ }
+}

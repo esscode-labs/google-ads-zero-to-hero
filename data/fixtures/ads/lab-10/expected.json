@@ -1,0 +1,30 @@
+{
+ "a": {
+  "strategy": "max_clicks_cap",
+  "wait": false
+ },
+ "b": {
+  "strategy": "max_clicks_cap",
+  "wait": true
+ },
+ "c": {
+  "strategy": "max_conversions",
+  "wait": false
+ },
+ "d": {
+  "strategy": "max_conversions",
+  "wait": false
+ },
+ "e": {
+  "strategy": "target_roas",
+  "wait": false
+ },
+ "f": {
+  "strategy": "target_cpa",
+  "wait": false
+ },
+ "g": {
+  "strategy": "max_conversions",
+  "wait": false
+ }
+}

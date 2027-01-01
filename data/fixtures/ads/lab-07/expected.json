@@ -1,0 +1,25 @@
+{
+ "a": [],
+ "b": [
+  "DISPLAY_ON",
+  "SEARCH_PARTNERS_ON"
+ ],
+ "c": [
+  "LOCATION_OPTION_BROAD",
+  "NO_LANGUAGE",
+  "NO_LOCATION",
+  "NO_TIME_ZONE"
+ ],
+ "d": [
+  "SCHEDULE_BAD_HOURS"
+ ],
+ "e": [
+  "SCHEDULE_OVERLAP"
+ ],
+ "f": [
+  "LOCATION_OPTION_BROAD",
+  "NO_LANGUAGE",
+  "NO_LOCATION",
+  "NO_TIME_ZONE"
+ ]
+}

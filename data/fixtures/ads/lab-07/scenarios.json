@@ -1,0 +1,189 @@
+{
+ "kind": "codes",
+ "scenarios": [
+  {
+   "id": "a",
+   "args": [
+    {
+     "networks": {
+      "search_partners": false,
+      "display": false
+     },
+     "location_option": "presence",
+     "locations": [
+      "United States"
+     ],
+     "languages": [
+      "en"
+     ],
+     "account_time_zone": "America/Chicago",
+     "schedule": [
+      {
+       "days": [
+        "mon",
+        "tue"
+       ],
+       "start": 7,
+       "end": 12
+      },
+      {
+       "days": [
+        "mon",
+        "tue"
+       ],
+       "start": 12,
+       "end": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "args": [
+    {
+     "networks": {
+      "search_partners": true,
+      "display": true
+     },
+     "location_option": "presence",
+     "locations": [
+      "United States"
+     ],
+     "languages": [
+      "en"
+     ],
+     "account_time_zone": "America/Chicago",
+     "schedule": [
+      {
+       "days": [
+        "mon",
+        "tue"
+       ],
+       "start": 7,
+       "end": 12
+      },
+      {
+       "days": [
+        "mon",
+        "tue"
+       ],
+       "start": 12,
+       "end": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "args": [
+    {
+     "networks": {
+      "search_partners": false,
+      "display": false
+     },
+     "location_option": "presence_or_interest",
+     "locations": [],
+     "languages": [],
+     "account_time_zone": "",
+     "schedule": [
+      {
+       "days": [
+        "mon",
+        "tue"
+       ],
+       "start": 7,
+       "end": 12
+      },
+      {
+       "days": [
+        "mon",
+        "tue"
+       ],
+       "start": 12,
+       "end": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "args": [
+    {
+     "networks": {
+      "search_partners": false,
+      "display": false
+     },
+     "location_option": "presence",
+     "locations": [
+      "United States"
+     ],
+     "languages": [
+      "en"
+     ],
+     "account_time_zone": "America/Chicago",
+     "schedule": [
+      {
+       "days": [
+        "sat"
+       ],
+       "start": 9,
+       "end": 9
+      },
+      {
+       "days": [
+        "sun"
+       ],
+       "start": 20,
+       "end": 26
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "args": [
+    {
+     "networks": {
+      "search_partners": false,
+      "display": false
+     },
+     "location_option": "presence",
+     "locations": [
+      "United States"
+     ],
+     "languages": [
+      "en"
+     ],
+     "account_time_zone": "America/Chicago",
+     "schedule": [
+      {
+       "days": [
+        "mon",
+        "tue"
+       ],
+       "start": 7,
+       "end": 14
+      },
+      {
+       "days": [
+        "tue"
+       ],
+       "start": 12,
+       "end": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "args": [
+    {}
+   ]
+  }
+ ]
+}
