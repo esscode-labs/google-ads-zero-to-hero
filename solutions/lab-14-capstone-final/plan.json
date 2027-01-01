@@ -108,7 +108,9 @@
       "kind": "keywords",
       "what": "add 3 negatives from the first search terms read",
       "reason": "3 terms with clicks and no relevance",
-      "expected": "less spend on recipe searches by the next weekly read"
+      "expected": "less spend on recipe searches by the next weekly read",
+      "tier": 2,
+      "approver": "owner"
     },
     {
       "date": "2027-03-10",
@@ -116,7 +118,10 @@
       "what": "raise the daily budget",
       "reason": "budget limited the campaign on 4 of 7 days",
       "expected": "more clicks, same cost per order, checked in 7 days",
-      "pct": 15
+      "pct": 15,
+      "tier": 3,
+      "approver": "owner",
+      "rollback": "set the daily budget back to the saved value"
     }
   ]
 }

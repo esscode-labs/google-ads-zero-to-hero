@@ -129,6 +129,30 @@ def _log_ok(log):
     return all((b - a).days >= 7 for a, b in zip(days, days[1:]))
 
 
+TIER_KINDS = {"keywords": 2, "ads": 2, "schedule": 2, "budget": 2, "bidding": 3, "conversions": 3, "settings": 3, "location": 3}
+
+
+def required_tier(entry):
+    """COURSE RULE: the approval tier a change needs. 1 = read and note only, 2 = the owner says yes,
+    3 = a named approver and a written rollback (money, bidding, tracking or reach settings, or a budget move over 10 percent)."""
+    tier = TIER_KINDS.get(entry.get("kind"), 3)
+    if entry.get("kind") == "budget" and abs(entry.get("pct", 0)) > 10:
+        tier = 3
+    return tier
+
+
+def _tiers_ok(log):
+    for c in log:
+        need = required_tier(c)
+        if c.get("tier") not in (1, 2, 3) or c["tier"] < need:
+            return False
+        if c["tier"] >= 2 and not str(c.get("approver", "")).strip():
+            return False
+        if c["tier"] == 3 and not str(c.get("rollback", "")).strip():
+            return False
+    return bool(log)
+
+
 def items(plan):
     """Return (dimension, item id, passed, hint) for every rubric item. A missing key counts as failed."""
     out = []
@@ -321,6 +345,12 @@ def items(plan):
         "operate.gate",
         lambda: _log_ok(plan["change_log"]),
         "each change has a reason and an expectation, budget moves stay within 20%, changes are 7 or more days apart",
+    )
+    add(
+        "operate",
+        "operate.tiers",
+        lambda: _tiers_ok(plan["change_log"]),
+        "each change names its approval tier (2 or 3 as the rule needs), an approver, and a rollback at tier 3",
     )
     add(
         "operate",

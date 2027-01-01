@@ -51,6 +51,10 @@ Las lecciones 1 a 14 del curso corresponden a los laboratorios 1 a 14.
 
 Los archivos compartidos se copian, nunca se importan entre carpetas: `checks/__init__.py`, `__main__.py`, `run.py`, `lib.py`, `pytest.ini`, `requirements.txt` y el archivo de exclusión son idénticos byte a byte a los del playground `django-first-app-safely` (`tests/test_shared_and_data.py` los vigila). `checks/vlib.py`, `checks/labs.py`, `checks/capstone.py`, `checks/scorer.py` y `checks/lab_NN.py` son propios de este curso.
 
+## Qué comprueban de verdad los laboratorios
+
+Los laboratorios ejecutan Python real (biblioteca estándar) sobre archivos sintéticos: cada comprobación llama a tu función con escenarios fijos y compara el resultado con una referencia, y el evaluador del proyecto final calcula valores reales a partir del plan (totales, topes, pasos, niveles de aprobación). No llaman a la API de Google Ads, no abren la interfaz real ni leen una cuenta real: las reglas son modelos simplificados del curso. Donde una lección nombra un menú o un ajuste de la plataforma real, está marcado UNVERIFIED en la lección y anotado en el archivo de revisión del responsable del curso.
+
 ## Solución de problemas
 
 - `No module named checks`: ejecuta los comandos desde la carpeta raíz del playground (la que tiene este README).

@@ -51,6 +51,10 @@ Lessons 1 to 14 of the course match labs 1 to 14.
 
 Shared files are copied, never imported across folders: `checks/__init__.py`, `__main__.py`, `run.py`, `lib.py`, `pytest.ini`, `requirements.txt` and the ignore file are byte-identical to the playground `django-first-app-safely` (`tests/test_shared_and_data.py` guards them). `checks/vlib.py`, `checks/labs.py`, `checks/capstone.py`, `checks/scorer.py` and `checks/lab_NN.py` are specific to this course.
 
+## What the checks really test
+
+The labs run real Python (the standard library) on synthetic files: each check calls your function with fixed scenarios and compares the result with a reference, and the capstone scorer computes real values from the plan (totals, caps, steps, approval tiers). They do not call the Google Ads API, open the real interface or read a real account: the rules are the course's own simplified models. Where a lesson names a menu or a setting of the live platform, it is tagged UNVERIFIED in the lesson and listed in the course owner-review file.
+
 ## Troubleshooting
 
 - `No module named checks`: run commands from the playground root folder (the one with this README).

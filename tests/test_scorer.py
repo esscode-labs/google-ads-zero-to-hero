@@ -45,6 +45,7 @@ FAULTS = {
     "operate.weekly": lambda p: p["routine"].update(minutes=5),
     "operate.change_log": lambda p: p["routine"].update(change_log=False),
     "operate.gate": lambda p: p["change_log"][0].update(reason=""),
+    "operate.tiers": lambda p: p["change_log"][1].update(tier=2),
     "operate.wait": lambda p: p["routine"].update(wait_days_after_change=2),
     "operate.approval": lambda p: p["routine"].update(no_change_without_approval=False),
     "operate.handover": lambda p: p["routine"].update(

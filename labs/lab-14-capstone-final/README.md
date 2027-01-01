@@ -8,8 +8,9 @@ Fixture: the scorer in `checks/scorer.py` reads your `plan.json`.
 
 1. Open `plan.json`: the build part is already right; measure and operate are not.
 2. Run `python -m checks lab-14` and fix the first item named in the hint; repeat until the scorer prints 100 for build, measure and operate.
-3. The scorer is a course rule set on synthetic data; it never reads a real account.
-4. Run `python -m checks lab-14`.
+3. Every change in the log needs a approval tier (2 or 3, as the rule in lesson 11 says), an approver and, at tier 3, a written rollback.
+4. The scorer is a course rule set on synthetic data; it never reads a real account.
+5. Run `python -m checks lab-14`.
 
 ## Expected result
 

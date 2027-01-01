@@ -8,8 +8,9 @@ Material: el evaluador de `checks/scorer.py` lee tu `plan.json`.
 
 1. Abre `plan.json`: la parte de construcción ya está bien; medir y operar no.
 2. Ejecuta `python -m checks lab-14` y corrige el primer elemento que nombra la pista; repite hasta que el evaluador muestre 100 en construir, medir y operar.
-3. El evaluador es un conjunto de reglas del curso sobre datos sintéticos; nunca lee una cuenta real.
-4. Ejecuta `python -m checks lab-14`.
+3. Cada cambio del registro necesita un nivel de aprobación (2 o 3, según la regla de la lección 11), quien aprueba y, en el nivel 3, un rollback escrito.
+4. El evaluador es un conjunto de reglas del curso sobre datos sintéticos; nunca lee una cuenta real.
+5. Ejecuta `python -m checks lab-14`.
 
 ## Resultado esperado
 
